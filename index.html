@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Centre Médical Voltaire — Cardiologie, Pédiatrie, Médecine interne | Paris 11e</title>
+  <meta name="description" content="Cabinet médical spécialisé au cœur de Paris. Cardiologie, pédiatrie et médecine interne. Prise de rendez-vous en ligne rapide et simple." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://centre-voltaire.fr/" />
+
+  <meta property="og:title" content="Centre Médical Voltaire — Paris 11e" />
+  <meta property="og:description" content="Soins spécialisés de qualité. Prise de RDV en ligne 24h/24." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://centre-voltaire.fr/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&q=80&auto=format&fit=crop" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta name="theme-color" content="#0EA5C9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230EA5C9'/%3E%3Cpath d='M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z' fill='white'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Centre Médical Voltaire",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Boulevard Voltaire",
+      "addressLocality": "Paris",
+      "postalCode": "75011",
+      "addressCountry": "FR"
+    },
+    "telephone": "+33143557890",
+    "openingHours": ["Mo-Fr 08:00-19:00", "Sa 09:00-13:00"],
+    "medicalSpecialty": ["Cardiology", "Pediatrics", "InternalMedicine"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Centre Médical Voltaire — accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32">
+            <rect width="32" height="32" rx="8" fill="currentColor" />
+            <path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff" />
+          </svg>
+        </span>
+        <span class="brand-name">Centre Médical Voltaire</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a href="#top">Accueil</a>
+        <a href="#specialites">Spécialités</a>
+        <a href="#medecins">Médecins</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="hero-badge">Centre Médical Voltaire · Paris 11e</span>
+          <h1>Votre santé,<br /><em>notre priorité.</em></h1>
+          <p>Des soins spécialisés de qualité au cœur de Paris, avec des médecins à votre écoute.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary-hero">Prendre rendez-vous</a>
+            <a href="#specialites" class="btn-secondary-hero">Nos spécialités &rarr;</a>
+          </div>
+          <p class="hero-reassurance">Lun–Ven 8h–19h · Sam 9h–13h · <a href="tel:+33143557890" style="color:rgba(255,255,255,0.65); text-decoration:none;">+33 1 43 55 78 90</a></p>
+        </div>
+      </div>
+
+      <!-- Barre RDV en bas du hero -->
+      <form class="rdv-bar" id="rdv-bar">
+        <div class="rdv-field">
+          <label for="rdv-specialite">Spécialité</label>
+          <select id="rdv-specialite" name="specialite">
+            <option>Cardiologie</option>
+            <option>Pédiatrie</option>
+            <option>Médecine interne</option>
+          </select>
+        </div>
+        <div class="rdv-field">
+          <label for="rdv-medecin">Médecin</label>
+          <select id="rdv-medecin" name="medecin">
+            <option>Dr. Martin</option>
+            <option>Dr. Dubois</option>
+            <option>Dr. Bernard</option>
+          </select>
+        </div>
+        <div class="rdv-field">
+          <label for="rdv-date">Date souhaitée</label>
+          <input type="date" id="rdv-date" name="date" />
+        </div>
+        <button type="submit" class="rdv-bar-btn">Réserver &rarr;</button>
+      </form>
+    </section>
+
+    <!-- ============ SPÉCIALITÉS ============ -->
+    <section class="specialites" id="specialites">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Nos domaines d'expertise</p>
+          <h2>Nos spécialités</h2>
+        </header>
+
+        <div class="cards-3" data-reveal-group>
+          <article class="spec-card reveal">
+            <span class="spec-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 40C11 31 5 24 5 16.5 5 11 9.5 7 15 7c3.6 0 6.9 2 9 5 2.1-3 5.4-5 9-5 5.5 0 10 4 10 9.5 0 3-1 5.7-2.8 8.5" />
+                <path d="M4 26h9l3-7 5 14 4-9 2 2h6" />
+              </svg>
+            </span>
+            <h3>Cardiologie</h3>
+            <p>Diagnostic et suivi des maladies cardiovasculaires. Électrocardiogramme, échocardiographie, bilan cardiaque complet.</p>
+            <p class="spec-doc">Médecin&nbsp;: Dr. Sophie Martin</p>
+          </article>
+
+          <article class="spec-card reveal">
+            <span class="spec-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="24" cy="20" r="10" />
+                <circle cx="13" cy="11" r="4" />
+                <circle cx="35" cy="11" r="4" />
+                <path d="M13 39c0-6 4.9-10 11-10s11 4 11 10" />
+                <circle cx="20" cy="19" r="1.6" fill="currentColor" stroke="none" />
+                <circle cx="28" cy="19" r="1.6" fill="currentColor" stroke="none" />
+                <path d="M21 24.5c1.2 1.6 4.8 1.6 6 0" />
+              </svg>
+            </span>
+            <h3>Pédiatrie</h3>
+            <p>Suivi de la croissance, vaccinations, consultations de nourrissons à adolescents. Urgences pédiatriques légères.</p>
+            <p class="spec-doc">Médecin&nbsp;: Dr. Thomas Dubois</p>
+          </article>
+
+          <article class="spec-card reveal">
+            <span class="spec-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6v9a10 10 0 0 0 20 0V6" />
+                <path d="M5 6h5M25 6h5" />
+                <path d="M19 24.5V30a11 11 0 0 0 22 0v-2.5" />
+                <circle cx="41" cy="24" r="5" />
+              </svg>
+            </span>
+            <h3>Médecine interne</h3>
+            <p>Bilan de santé complet, maladies chroniques, coordination entre spécialistes. Médecine préventive et curative.</p>
+            <p class="spec-doc">Médecin&nbsp;: Dr. Claire Bernard</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÉDECINS ============ -->
+    <section class="medecins" id="medecins">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">À votre écoute</p>
+          <h2>Notre équipe médicale</h2>
+        </header>
+
+        <div class="cards-3" data-reveal-group>
+          <article class="doc-card reveal">
+            <div class="doc-photo">
+              <img src="images/doctor2.jpg"
+                   alt="Portrait du Dr. Sophie Martin" width="400" height="400" loading="lazy" />
+            </div>
+            <h3>Dr. Sophie Martin</h3>
+            <p class="doc-role">Cardiologue</p>
+            <p>Cardiologue interventionnelle, 15 ans d'expérience. Ancienne interne des Hôpitaux de Paris.</p>
+          </article>
+
+          <article class="doc-card reveal">
+            <div class="doc-photo">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80"
+                   alt="Portrait du Dr. Thomas Dubois" width="400" height="400" loading="lazy" />
+            </div>
+            <h3>Dr. Thomas Dubois</h3>
+            <p class="doc-role">Pédiatre</p>
+            <p>Pédiatre spécialisé en néonatologie. Diplômé de la Faculté de Médecine Paris VI.</p>
+          </article>
+
+          <article class="doc-card reveal">
+            <div class="doc-photo">
+              <img src="images/team.jpg"
+                   alt="Portrait du Dr. Claire Bernard" width="400" height="400" loading="lazy" />
+            </div>
+            <h3>Dr. Claire Bernard</h3>
+            <p class="doc-role">Médecine interne</p>
+            <p>Spécialiste en médecine interne et maladies rares. Membre de la Société Française de Médecine Interne.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TÉMOIGNAGES ============ -->
+    <section class="temoignages" id="temoignages">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Avis de patients</p>
+          <h2>Ce que disent nos patients</h2>
+        </header>
+      </div>
+      <div class="ticker" aria-label="Témoignages de patients">
+        <div class="ticker-track" id="ticker-track"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Bon à savoir</p>
+          <h2>Questions fréquentes</h2>
+        </header>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Comment prendre rendez-vous&nbsp;?</button>
+            <div class="faq-answer">
+              <p>Vous pouvez prendre rendez-vous en ligne via notre formulaire, par téléphone au +33 1 43 55 78 90 (Lun-Ven 8h-19h, Sam 9h-13h) ou directement en cabinet.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Quels sont vos horaires d'ouverture&nbsp;?</button>
+            <div class="faq-answer">
+              <p>Nous sommes ouverts du lundi au vendredi de 8h à 19h et le samedi de 9h à 13h. Fermé le dimanche et les jours fériés.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Acceptez-vous les nouvelles cartes vitale&nbsp;?</button>
+            <div class="faq-answer">
+              <p>Oui, nous acceptons la carte vitale et travaillons avec la plupart des mutuelles. Contactez-nous pour vérifier votre couverture.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Puis-je consulter sans rendez-vous&nbsp;?</button>
+            <div class="faq-answer">
+              <p>Les consultations se font sur rendez-vous. En cas d'urgence légère, appelez-nous et nous ferons le nécessaire pour vous recevoir rapidement.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Quels documents apporter&nbsp;?</button>
+            <div class="faq-answer">
+              <p>Carte vitale, carte mutuelle, ordonnances en cours, résultats d'examens récents et carnet de santé pour les enfants.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Prise de rendez-vous &amp; renseignements</p>
+          <h2>Nous contacter</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="info-list">
+              <li>
+                <span class="info-ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                </span>
+                <span><strong>Adresse</strong><br />12 Boulevard Voltaire, 75011 Paris</span>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4.5L9 9a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z"/></svg>
+                </span>
+                <span><strong>Téléphone</strong><br /><a href="tel:+33143557890">+33 1 43 55 78 90</a></span>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </span>
+                <span><strong>Email</strong><br /><a href="mailto:contact@centre-voltaire.fr">contact@centre-voltaire.fr</a></span>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+                </span>
+                <span><strong>Horaires</strong><br />Lun–Ven 8h–19h · Sam 9h–13h</span>
+              </li>
+            </ul>
+
+            <div class="map-frame">
+              <iframe
+                title="Carte — 12 Boulevard Voltaire, 75011 Paris"
+                src="https://www.google.com/maps?q=12%20Boulevard%20Voltaire%2C%2075011%20Paris&output=embed"
+                width="100%" height="260" style="border:0" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="c-nom">Nom</label>
+              <input type="text" id="c-nom" name="nom" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" name="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="c-tel">Téléphone</label>
+              <input type="tel" id="c-tel" name="telephone" autocomplete="tel" />
+            </div>
+            <div class="field">
+              <label for="c-specialite">Spécialité</label>
+              <select id="c-specialite" name="specialite">
+                <option>Cardiologie</option>
+                <option>Pédiatrie</option>
+                <option>Médecine interne</option>
+                <option>Autre / je ne sais pas</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Centre Médical Voltaire</span>
+        <p>12 Boulevard Voltaire, 75011 Paris</p>
+        <a href="tel:+33143557890">+33 1 43 55 78 90</a>
+      </div>
+      <div class="footer-links">
+        <a href="#specialites">Spécialités</a>
+        <a href="#medecins">Médecins</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact">Prendre RDV</a>
+      </div>
+      <div class="footer-horaires">
+        <p>Lun–Ven : 8h–19h</p>
+        <p>Samedi : 9h–13h</p>
+        <p>Dimanche : Fermé</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Urgences : SAMU 15 · Police 17 · Pompiers 18</p>
+      <p>© <span id="year">2025</span> Centre Médical Voltaire · Site démo — données fictives</p>
+    </div>
+  </footer>
+
+  <!-- ============ CHATBOT ============ -->
+  <button class="chat-toggle" id="chat-toggle" aria-expanded="false" aria-controls="chat-panel">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2Z"/></svg>
+    <span>Besoin d'aide&nbsp;?</span>
+  </button>
+
+  <section class="chat-panel" id="chat-panel" aria-hidden="true" aria-label="Assistant du Centre Médical Voltaire">
+    <header class="chat-head">
+      <div>
+        <p class="chat-title">Assistant Voltaire</p>
+        <p class="chat-sub">Renseignements &amp; rendez-vous</p>
+      </div>
+      <button class="chat-close" id="chat-close" aria-label="Fermer l'assistant">&times;</button>
+    </header>
+    <div class="chat-log" id="chat-log" role="log" aria-live="polite"></div>
+    <form class="chat-form" id="chat-form">
+      <input type="text" id="chat-input" placeholder="Posez votre question…" autocomplete="off" aria-label="Votre message" />
+      <button type="submit" aria-label="Envoyer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </form>
+    <p class="chat-disclaimer">Cet assistant ne fournit aucun diagnostic médical. En cas d'urgence, appelez le 15.</p>
+  </section>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

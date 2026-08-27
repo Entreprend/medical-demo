@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://centre-voltaire.fr/sitemap.xml

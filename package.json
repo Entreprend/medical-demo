@@ -1,0 +1,11 @@
+{
+  "name": "centre-medical-voltaire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site vitrine du Centre Médical Voltaire — Paris 11e",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel deploy --prod"
+  }
+}
